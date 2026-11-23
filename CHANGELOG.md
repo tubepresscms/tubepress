@@ -2,6 +2,14 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.3.63 - 2026-11-23
+
+- Create pornstars, categories, tags and channels while adding a video or an album
+- In the Relations tab of a video, of Bulk Upload and of an album, type a name that does not exist yet and choose Create: it is added to your site when you save, with the type of the video or album.
+- A new name is marked New until you save, and nothing is created if you remove it or leave the page without saving.
+- A name that already exists is never duplicated, and a comma between tags adds them one after the other.
+- Pressing Enter in these fields now adds the highlighted entry instead of sending the form.
+
 ## 1.3.62 - 2026-11-21
 
 - "Delete the original" no longer removes the best quality the conversion made
