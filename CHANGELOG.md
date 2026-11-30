@@ -2,6 +2,16 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.3.64 - 2026-11-30
+
+- Lost video files come back, the page editor switches views again, stuck conversions finish
+- Videos whose files never reached your storage server, and are no longer on this server either, are downloaded again from the catalogue at no cost and put back in place with the same page, title and address. They appear in Download Queue as the "media-repair" batch, ahead of your other downloads.
+- Videos → No thumb now lists the catalogue videos whose thumbnail is missing, including those already checked before 1.3.59.
+- Pages: switching from HTML back to Visual brings the visual editor back, and clicking the view you are already in no longer drops your changes.
+- Conversion: a video whose original was already replaced on the storage by its re-encoded version no longer waits for ever for that original. The conversion finishes from the re-encoded file, and versions already on the storage are not made again.
+- AI Translate tells you when a field is too long to be translated, such as a page content over 20,000 characters, instead of leaving it out without a word.
+- The conversion Queue shows the retry count without a wrong maximum.
+
 ## 1.3.63 - 2026-11-23
 
 - Create pornstars, categories, tags and channels while adding a video or an album
