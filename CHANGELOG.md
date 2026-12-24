@@ -2,6 +2,25 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.0 - 2026-12-24
+
+- Works on almost any hosting, videos of any size, FFmpeg in one click, about 200 corrections
+- Hosting: PHP 8.1 and newer, MySQL 5.7 and MariaDB 10.3 and newer, Apache, Nginx and LiteSpeed; at the root of a domain, in a folder, or without URL rewriting. PHP extensions that are missing (mbstring, fileinfo, curl, zip, sodium) and functions removed by a host no longer stop the site, the setup or the updates.
+- Large videos: the video form and Bulk Upload send them in pieces. The limits of PHP, Nginx and Cloudflare no longer stop them, and an interrupted upload goes on. Without FFmpeg, your browser makes the thumbnail and reads the duration.
+- FFmpeg in one click: Settings → Transcoding → Servers.
+- Setup: a few seconds instead of a minute, clear messages, and it can take over the database of an existing TubePress site.
+- Updates: every file is checked before anything changes, everything is put back if something fails, and the last five backups are kept.
+- Your address: when your site is opened at a new domain or in https, the admin offers to use it for the links, the sitemap and the emails.
+- Conversions: no more videos stuck in Processing or Error, and an original is never deleted before a version exists. If you use a conversion server, please download its script again.
+- Storage servers: S3 without a Media URL, FTP behind a NAT, and Secure URLs behind aaPanel, CloudPanel and Plesk now work.
+- Catalogue: a video is never paid twice and a paid one is never lost; an outage pauses the Download Queue instead of emptying it.
+- CSV, JSON and feed imports: an update no longer erases the player, the description or the views; imports are much faster, and a pause keeps the progress.
+- Search finds short words (4K, 3D, VR) and titles in Japanese, Chinese or Thai.
+- Player: changing the quality no longer stops the video.
+- Emails with accents or long lines arrive, more SMTP servers are supported, and a refusal says why.
+- Search engines: imported videos reach the sitemap within the hour; translated pages, canonical and hreflang addresses are right.
+- Admin: forms no longer lose what you typed, lists no longer repeat or hide rows, a double click no longer creates two records, and two-factor sign-in explains a refused code.
+
 ## 1.3.64 - 2026-11-30
 
 - Lost video files come back, the page editor switches views again, stuck conversions finish
