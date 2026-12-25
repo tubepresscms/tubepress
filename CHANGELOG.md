@@ -2,6 +2,16 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.3 - 2026-12-25
+
+- Every new video gets a thumbnail, and files browsers cannot play are converted first
+- New Video: when you choose no thumbnail, one is taken from the video file. With conversion on, the video was left without a picture. If your browser cannot read the file, FFmpeg takes the picture and the duration on the server. Bulk Upload does the same.
+- MKV, AVI, WMV and HEVC files, and videos with AC-3 sound: the original was offered to visitors as the best quality, and many browsers showed a black player or played no sound. With conversion on, such a video is now converted first and goes online when it is ready. With conversion off, the admin tells you that many browsers cannot play it.
+- Storage: a storage that holds photo albums can no longer be deleted by mistake, and its card shows how many albums it holds.
+- Updates: visitors no longer meet an error page for a second or two while a new version is put in place.
+- A site installed from the command line without its address offers to save it, at the top of the admin.
+- Bulk Upload, Server Health and the help give the right limits: up to 20 GB per video, whatever the settings of PHP.
+
 ## 1.4.2 - 2026-12-25
 
 - Updates from very old versions bring the texts of the site too
