@@ -2,6 +2,12 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.2 - 2026-12-25
+
+- Updates from very old versions bring the texts of the site too
+- Updating a site from 1.0.72 or older left the language files of the old version in place, and some pages showed the name of a text instead of the text. The site now notices it and puts its language files up to date by itself, within a few minutes.
+- No more "session_start(): ps_files_cleanup_dir: opendir(...) failed: Permission denied" lines in the PHP log of servers that impose their own sessions folder.
+
 ## 1.4.1 - 2026-12-25
 
 - Official links on channel pages, updates that end cleanly on busy sites, sections of photo sites
