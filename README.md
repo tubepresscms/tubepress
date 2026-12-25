@@ -16,7 +16,7 @@
 
 ## Why TubePress
 
-- **Video pipeline built in** — videos of any size, sent in pieces that go on after a lost connection; FFmpeg installed in one click on a server that has none; transcoding with admin‑defined formats and renditions (keep the original as the top quality, or drop it once converted to save storage), poster thumbnails, animated hover previews, optional watermark and intro burn‑ins, multi‑server storage.
+- **Video pipeline built in** — videos of any size, sent in pieces that go on after a lost connection; FFmpeg installed in one click on a server that has none; transcoding with admin‑defined formats and renditions (keep the original as the top quality, or drop it once converted to save storage), timeline previews on the progress bar of the player, optional watermark and intro burn‑ins, multi‑server storage.
 - **Content catalogue** — over 2.1 million catalogue items (1.5M+ videos, 565k+ photo galleries) available for one‑click, per‑item import, so a new site is never empty.
 - **Bulk import, upload, tagging & categories** — CSV/JSON feeds with mapping, scheduling and safe re‑runs, a drag‑and‑drop bulk uploader that turns any number of local video files into videos in one go (titles, thumbnails and durations filled in automatically), and bulk editing that adds or removes tags, categories, channels and pornstars on a whole selection of videos or albums — or on every result of a search — in one step.
 - **Backup sources** — give a video several players: embed codes from other hosts or video files you upload (other parts, versions or mirrors, converted like the main video). Visitors switch between them with one click under the player, without reloading the page, so a video stays watchable when a host removes or blocks it.
