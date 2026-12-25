@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.1 - 2026-12-25
+
+- Official links on channel pages, updates that end cleanly on busy sites, sections of photo sites
+- Channels: the form of a channel (videos and albums) has a new "Official links" box for its site, shops and social networks. Each link has a label and an icon, and the arrows set the order. They show as buttons under the description of the channel page and open in a new tab. Update your theme too: Giga 1.3.8, Simply 1.3.14, Hentai Noir 1.3.14 or PicsXXX 1.2.1.
+- Updates: a visitor arriving in the middle of an update could start the database changes a second time, and the update ended with "Some database migrations had errors". They now run once.
+- Sitemap: when a site had videos of one type and albums of several (straight, gay, hentai), some of its album categories, tags, pornstars and channels were missing. All of them are listed.
+- Photo sites with PicsXXX: each type of gallery has its section and its address again. The switch of the header led to a page not found.
+- Conversion servers: when a server runs an older copy of the script than your site, the admin names it and tells what to do. The message goes by itself once the script is replaced.
+
 ## 1.4.0 - 2026-12-24
 
 - Works on almost any hosting, videos of any size, FFmpeg in one click, about 200 corrections
