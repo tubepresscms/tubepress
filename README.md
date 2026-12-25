@@ -1,6 +1,6 @@
 # TubePress — Free, Self‑Hosted Adult Tube Site CMS
 
-![PHP 8.2+](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![PHP 8.1+](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)
 ![Price](https://img.shields.io/badge/price-%240-2ea44f)
 ![License](https://img.shields.io/badge/license-source--available-blue)
 ![Release](https://img.shields.io/github/v/release/tubepresscms/tubepress?label=latest)
@@ -16,13 +16,13 @@
 
 ## Why TubePress
 
-- **Video pipeline built in** — FFmpeg transcoding with admin‑defined formats and renditions (keep the original as the top quality, or drop it once converted to save storage), poster thumbnails, animated hover previews, optional watermark and intro burn‑ins, multi‑server storage.
-- **Content catalogue** — over 1.9 million catalogue items (1.4M+ videos, 565k+ photo galleries) available for one‑click, per‑item import, so a new site is never empty.
+- **Video pipeline built in** — videos of any size, sent in pieces that go on after a lost connection; FFmpeg installed in one click on a server that has none; transcoding with admin‑defined formats and renditions (keep the original as the top quality, or drop it once converted to save storage), poster thumbnails, animated hover previews, optional watermark and intro burn‑ins, multi‑server storage.
+- **Content catalogue** — over 2.1 million catalogue items (1.5M+ videos, 565k+ photo galleries) available for one‑click, per‑item import, so a new site is never empty.
 - **Bulk import, upload, tagging & categories** — CSV/JSON feeds with mapping, scheduling and safe re‑runs, a drag‑and‑drop bulk uploader that turns any number of local video files into videos in one go (titles, thumbnails and durations filled in automatically), and bulk editing that adds or removes tags, categories, channels and pornstars on a whole selection of videos or albums — or on every result of a search — in one step.
 - **Backup sources** — give a video several players: embed codes from other hosts or video files you upload (other parts, versions or mirrors, converted like the main video). Visitors switch between them with one click under the player, without reloading the page, so a video stays watchable when a host removes or blocks it.
 - **Ad system built in** — dozens of placement zones across pages and player (VAST‑compatible pre/mid/post‑roll slots and on‑pause banners), managed from the admin.
 - **Member accounts** — registration, favorites, watch history and comments: the audience layer, on your own domain.
-- **Channel subscriptions** — members follow the channels they like, for free, and get a feed of their new videos with "New" badges; you see subscriber counts per channel.
+- **Channel subscriptions** — members follow the channels they like, for free, and get a feed of their new videos with "New" badges; you see subscriber counts per channel. A channel page can list the official links of its creator: site, shops and social networks.
 - **Member uploads** — optional and moderated: members send their own videos through a guided, resumable upload page (large files, phones, flaky connections), or submit a video hosted elsewhere with its embed code, and you approve or reject each one from a review queue, with an email to the member either way.
 - **Native CTR ranking** — impressions and clicks measured per video and fed back into listing order; no external recommendation service required.
 - **SEO by default** — VideoObject / BreadcrumbList schema, XML sitemaps, hreflang, clean canonical URLs, server‑rendered HTML.
@@ -32,16 +32,16 @@
 - **Compliance tooling** — Age Gate plugin (multiple modes, RTA labeling), per‑video reporting with a moderation queue, editable legal pages, role‑based admin/moderator accounts.
 - **Themes & plugins** — three free themes ship with every install: Giga (the default theme), Simply and Hentai Noir; optional premium themes and plugins on the marketplace; theme API and plugin system, with readable PHP throughout.
 - **Optional AI add‑ons** — credit‑priced title and description rewriting — at import, or on videos and albums already on your site, one by one or in bulk, with the original text kept — and entity translation, on top of the free core; credits are topped up with cryptocurrency.
-- **Self‑hosted, portable, yours** — plain PHP 8.2+ and MySQL/MariaDB; install with a 5‑step web wizard in about five minutes.
+- **Self‑hosted, portable, yours** — plain PHP 8.1+ and MySQL/MariaDB on almost any hosting: Apache, nginx or LiteSpeed, at the root of a domain or in a folder, with or without URL rewriting. A web wizard sets it up in minutes, and an update that cannot finish puts the site back as it was.
 
 ## Requirements
 
 | Component | Minimum |
 |---|---|
-| PHP | **8.2+** (built for 8.4, strict types) with PDO, mbstring, json, curl, fileinfo |
-| Database | MySQL 8.0+ or MariaDB 10.4+ |
-| Web server | Apache (mod_rewrite) or nginx |
-| Media | FFmpeg for transcoding, thumbnails and previews |
+| PHP | **8.1+** (8.4 recommended) with pdo_mysql; mbstring, curl, zip, fileinfo and GD are recommended |
+| Database | MySQL 5.7.8+ or MariaDB 10.3+ |
+| Web server | Apache, nginx or LiteSpeed (URL rewriting recommended, not required) |
+| Media | FFmpeg to convert videos: one click in the admin installs it when the server has none |
 | HTTPS | Recommended everywhere; required for the installable mobile app |
 
 ## Install in five minutes
