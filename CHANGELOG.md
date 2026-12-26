@@ -2,6 +2,13 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.6 - 2026-12-26
+
+- Plugins, one click away
+- Plugins page: each plugin shows its icon, its state and a button that opens it, on phones too.
+- The lines of the plugins in the menu are in alphabetical order.
+- New installations come with Giga 1.5.0, Simply 1.4.0 and Hentai Noir 1.4.0, made for CTR Ranking 5.
+
 ## 1.4.5 - 2026-12-26
 
 - Sites installed in a folder: every picture at the right address
