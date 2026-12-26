@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.4 - 2026-12-26
+
+- Faster lists on large libraries, HTML banners shown whole
+- Categories, tags, pornstars and channels with many videos: a page is read directly in the chosen order instead of sorting everything first.
+- Covers of categories, pornstars and channels, and the videos suggested beside a video, are kept ready on servers with APCu.
+- An HTML ad wider than its place, such as a 728×90 banner on a phone, is scaled to fit instead of being cut. The large homepage banner is shown at its full height and never makes the page wider than the screen.
+- The title of the search page is in the language of the visitor.
+- New installs start with Giga 1.4.0, and the help center describes its new Appearance screen.
+
 ## 1.4.3 - 2026-12-25
 
 - Every new video gets a thumbnail, and files browsers cannot play are converted first
