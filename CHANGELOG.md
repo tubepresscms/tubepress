@@ -2,6 +2,12 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.5 - 2026-12-26
+
+- Sites installed in a folder: every picture at the right address
+- On a site installed in a folder (example.com/tube), the pictures of the cards added once the page is open (saved videos, personal rows, live filters) are found in every size.
+- New installs start with Giga 1.4.1: exact on Safari and Firefox, announcement bar repaired.
+
 ## 1.4.4 - 2026-12-26
 
 - Faster lists on large libraries, HTML banners shown whole
