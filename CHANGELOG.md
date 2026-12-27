@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.7 - 2026-12-27
+
+- New plugins and themes, on the dashboard
+- New in the marketplace: a plugin or a theme released in the last 30 days shows on the dashboard, with its picture, its price, its details and its Buy button. The block is there only when something is new, for administrators, and the × of a card hides it for good.
+- Plugins and Themes pages: new items come first, with a New badge. The details of a plugin show its picture.
+- Help center: the steps to buy a plugin or a theme are numbered.
+- The background worker stays stopped when heartbeat_enabled is set to 0.
+- New installations come with Giga 1.5.1, Simply 1.4.1 and Hentai Noir 1.4.1.
+
 ## 1.4.6 - 2026-12-26
 
 - Plugins, one click away
