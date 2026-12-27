@@ -29,7 +29,7 @@
 - **Multilingual** — 30 interface languages shipped; per‑entity translation tooling, with optional AI translation of videos, albums, pages, categories, tags, performers and channels.
 - **Photo galleries & albums** — first‑class image content type alongside video.
 - **Installable mobile app (PWA)** — visitors can add your site to their home screen with your own name, icon and colours; it opens full screen and shows a clean offline page instead of a browser error. No app store involved.
-- **Compliance tooling** — Age Gate plugin (multiple modes, RTA labeling), per‑video reporting with a moderation queue, editable legal pages, role‑based admin/moderator accounts.
+- **Compliance tooling** — optional Age Gate plugin (multiple modes, RTA labeling), per‑video reporting with a moderation queue, editable legal pages, role‑based admin/moderator accounts.
 - **Themes & plugins** — three free themes ship with every install: Giga (the default theme), Simply and Hentai Noir; optional premium themes and plugins on the marketplace; theme API and plugin system, with readable PHP throughout.
 - **Optional AI add‑ons** — credit‑priced title and description rewriting — at import, or on videos and albums already on your site, one by one or in bulk, with the original text kept — and entity translation, on top of the free core; credits are topped up with cryptocurrency.
 - **Self‑hosted, portable, yours** — plain PHP 8.1+ and MySQL/MariaDB on almost any hosting: Apache, nginx or LiteSpeed, at the root of a domain or in a folder, with or without URL rewriting. A web wizard sets it up in minutes, and an update that cannot finish puts the site back as it was.
@@ -57,12 +57,12 @@ Full walkthrough: [documentation](https://tubepress.io/documentation) · [how to
 ## Pricing & license
 
 - The **core CMS is free**, for unlimited sites of your own — no trials, no feature gates, no per‑domain fees.
-- **The bundled themes are free too** — Giga (the default theme), Simply and Hentai Noir ship with every install, and the Age Gate plugin is free. Premium add‑ons — the PicsXXX theme and the CTR Ranking, Backup Pro and White Label plugins — are optional one‑time purchases, and the content catalogue and the AI features are credit‑priced; credits are topped up with cryptocurrency.
+- **The bundled themes are free too** — Giga (the default theme), Simply and Hentai Noir ship with every install. Premium add‑ons — the PicsXXX theme and the Age Gate, CTR Ranking, Backup Pro, White Label, Domain Changer and Anti‑AdBlock plugins — are optional one‑time purchases, and the content catalogue and the AI features are credit‑priced; credits are topped up with cryptocurrency.
 - TubePress is **source‑available, not open‑source**: the PHP you deploy is fully readable and auditable, but the software remains proprietary and may not be redistributed or resold. See [LICENSE](LICENSE.md) and the [terms](https://tubepress.io/terms).
 
 ## FAQ
 
-**Is it really free?** Yes — the full core, for your own sites, without limits on videos or domains. The bundled themes (Giga, Simply and Hentai Noir) and the Age Gate plugin are free as well; premium add‑ons, catalogue imports and AI features are optional and paid with credits.
+**Is it really free?** Yes — the full core, for your own sites, without limits on videos or domains. The bundled themes (Giga, Simply and Hentai Noir) are free as well; premium add‑ons, catalogue imports and AI features are optional and paid with credits.
 
 **Is it open source?** No. The code is readable PHP (no ionCube, nothing encoded), which is why we say *source‑available* — but it is proprietary software, not OSI open source, and this repository is a publishing mirror rather than a development tree.
 
