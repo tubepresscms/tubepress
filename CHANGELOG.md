@@ -2,6 +2,12 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.8 - 2026-12-27
+
+- Licences stay valid when an old address still opens the site
+- The warning "this licence does not cover this domain" no longer appears on a correctly licensed site that also opens through another address, such as the domain it had before a move. The check used to go by the address of the visit that triggered it.
+- A paid plugin or theme switched off for that reason runs again as soon as the site is opened on its licensed domain.
+
 ## 1.4.7 - 2026-12-27
 
 - New plugins and themes, on the dashboard
