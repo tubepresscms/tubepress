@@ -2,6 +2,17 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.10 - 2026-12-28
+
+- Give members their own channel
+- Connect a member and a channel: open the channel and choose its Owner, or open the member in Users, where the new Channel box connects a channel or creates one with their username in one click. The member is told by email.
+- The videos a member uploads go into their channel by themselves. When you connect a channel, the videos they had already uploaded, if they were in no channel, are put into it. A member who runs several channels chooses one for each upload.
+- Members change the picture, the description, the website and the links of their channel from your site, on a computer or a phone, without any access to the admin.
+- Settings → Community → Member channels: choose what members can change, let every member who uploads get a channel automatically, or turn it off.
+- You see who runs each channel in the Channels and Users lists, and Telegram can tell you when an owner changes something.
+- It works with every theme. Update Giga to 1.6.0, Simply or Hentai Noir to 1.5.0, or Onyx to 1.1.0 to also get My channel in the account menu and the channel on the upload page.
+- Help center: a new article explains how to give members their own channel.
+
 ## 1.4.9 - 2026-12-28
 
 - Publish or hide many videos and albums at once
