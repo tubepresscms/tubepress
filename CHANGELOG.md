@@ -2,6 +2,12 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.12 - 2026-12-28
+
+- Open any page of your site from the admin
+- The lists of videos, albums, categories, tags, pornstars and channels have a new arrow button, before Edit. It opens the page on your site, in a new tab.
+- The same link, View on site, is at the top of each form.
+
 ## 1.4.11 - 2026-12-28
 
 - Members manage their own videos
