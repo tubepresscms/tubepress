@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.14 - 2026-12-28
+
+- Members say who is in their videos
+- On the upload form and when they edit a video, members type a name and pick it from your pornstars, with the picture and the number of videos. On hentai videos the field is called Artists, as on the rest of the site.
+- Someone is missing? They can add the name. It waits for your approval with the video, marked NEW, and you can remove it with ×. Its page is created when you approve. For members who need no approval, it is created at once.
+- You decide: in Settings → Community → What members can do with their videos, under Pornstars, let them add missing names (how it works after the update), only choose from your list, or not be asked.
+- To have the field on the upload form, update your theme too: Giga 1.8.0, Simply 1.7.0, Hentai Noir 1.7.0 or Onyx 1.3.0. With any other theme, members add pornstars by editing their video.
+- The Help Center explains it all.
+
 ## 1.4.13 - 2026-12-28
 
 - Imported videos stay drafts when auto-publish is off
