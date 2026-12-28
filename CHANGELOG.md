@@ -2,6 +2,18 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.11 - 2026-12-28
+
+- Members manage their own videos
+- Members edit their videos from your site: title, description, categories, tags and picture. They can also hide a video and put it back, and delete it. They find this in My uploads and, if they run a channel, in My channel, where they search their videos and add new ones.
+- You decide what is allowed: Settings → Community → What members can do with their videos. Everything is on after the update; switch off what you do not want.
+- When a member changes a video that is already online, the changes wait for your approval in Videos → Member uploads → Changes to review, with the old and the new version side by side. You can let them show at once instead. If your site does not review uploads, they show at once.
+- Another rule for one member: in Users, the new Videos box gives them more or fewer rights than the others, uploading included. Say no to everybody and yes to one creator, or the opposite, and let the members you trust publish without your approval.
+- Members also manage the videos you put in their channel. When they delete one of yours, it only leaves their channel and stays on your site. This can be switched off.
+- What you decide always wins: a video you set to Draft or Private cannot be put back by the member. In your Videos list, a video taken off the site by its member says Hidden by its owner.
+- It works with every theme. Update Giga to 1.7.0, Simply or Hentai Noir to 1.6.0, or Onyx to 1.2.0 to have the buttons built in.
+- Help Center: a new article explains how to let members manage their videos.
+
 ## 1.4.10 - 2026-12-28
 
 - Give members their own channel
