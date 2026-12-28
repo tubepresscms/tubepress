@@ -2,6 +2,14 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.13 - 2026-12-28
+
+- Imported videos stay drafts when auto-publish is off
+- With "Auto-publish imported videos" switched off, videos that were converted after their import went online anyway. They now stay drafts until you publish them. If it is switched on, nothing changes.
+- If you publish a draft from its form while its file is still being converted, it goes online by itself as soon as the file is ready.
+- The import settings and the download queue say where imported videos go.
+- Videos already being converted when you update will still go online at the end.
+
 ## 1.4.12 - 2026-12-28
 
 - Open any page of your site from the admin
