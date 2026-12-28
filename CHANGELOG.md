@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.9 - 2026-12-28
+
+- Publish or hide many videos and albums at once
+- Videos and Albums: the selection bar now has Status, next to Type. Tick rows, or use "Select all N matching", choose Published, Draft or Private, and all of them change at once, with a progress bar on large selections. To put all your drafts online: choose Draft in the status filter, select them all, then Status and Published.
+- Before you confirm, the window shows what will be left out, and why: videos still being converted (they go live by themselves once they are ready), videos that could not be converted, and member uploads that wait for your review or that you refused.
+- A video published for the first time gets the current date and shows among the newest; one that already had a publish date keeps it.
+- Help center: a new article explains how to publish or hide many videos or albums at once.
+- New installations come with Giga 1.5.2, Simply 1.4.2 and Hentai Noir 1.4.2.
+
 ## 1.4.8 - 2026-12-27
 
 - Licences stay valid when an old address still opens the site
