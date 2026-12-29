@@ -2,6 +2,17 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.4.15 - 2026-12-29
+
+- Your site makes the preview clips by itself
+- The short clip that plays when a visitor hovers a video is now made by your site, from the video itself. There is nothing to attach any more: New Video, Bulk Upload, uploads by members on the front end, imports and feeds all get one, a little after the video is added. A clip you upload, or that comes with an import, is always kept.
+- For the videos you already have: Settings → Transcoding → Preview clips → Make the missing clips. It goes through your library in the background, newest videos first, and only makes what is missing. On the same page you choose the length of the clips.
+- On the page of a video, in the Media tab: make its clip, make another one with other moments, upload your own or remove it.
+- After the update it is on for new videos if Transcoding is on. If not, tick it on that page: it works without Transcoding, all it needs is FFmpeg.
+- If your site has no FFmpeg of its own and a remote server converts your videos, the admin asks you to download the script of that server again.
+- Fixed: a small video kept on a storage server could not be played when Timeline was on.
+- The Help Center explains it all.
+
 ## 1.4.14 - 2026-12-28
 
 - Members say who is in their videos
