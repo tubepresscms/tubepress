@@ -2,6 +2,21 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.6.1 - 2026-12-30
+
+- Appearance is now an editor: your real site on one side, its settings on the other.
+- Change a color, a logo, a title or a menu and see it on your site at once. Your visitors only see it when you press Save. You can leave and finish later, or discard everything.
+- Click a part of your site to open its settings. Look at any page, as on a computer, a tablet or a phone.
+- The same pages, the same words and the same controls in every theme. It needs the new version of your theme (Giga 1.10, Simply 1.9, Hentai Noir 1.9, Onyx 1.5, PicsXXX 1.5): update TubePress first, then the theme. Older versions keep the pages they had.
+- The Import page opens at once and stays quick: the list you had is shown straight away, the next page is ready before you ask, and pictures are not loaded twice.
+- The cards of the catalogue take less room, so you see more of them at once.
+- The window that imports from the catalogue is new: what you take, how the texts are written, what it costs and what is left, on one screen.
+- Pictures of the catalogue try again by themselves when they do not arrive the first time.
+- Every page of the admin uses the whole width of your screen: albums, videos, settings and all the other forms. Empty lists no longer leave a hole in the page.
+- Fixed: a gallery whose album was deleted can be imported again.
+- Fixed: a video you already paid for counts as free when you order it again after a failure.
+- The Help Center follows all of this, and opens beside your site in Appearance.
+
 ## 1.6.0 - 2026-12-30
 
 - Appearance is now an editor: your real site on one side, its settings on the other.
