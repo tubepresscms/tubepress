@@ -2,6 +2,15 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.7.1 - 2026-12-31
+
+- Move the sections of your pages, right on your site. This version also makes Appearance steadier on a slow server or a slow connection.
+- In Appearance, press Move: the page becomes a board, with one card for each section and its picture. Drag a card to its new place, or use its arrows. The switch shows or hides the section.
+- It works on the homepage, on the page of a video and on the page of a gallery, from a computer or a phone.
+- Undo takes back a change and Done shows the real page. Your visitors see the new order when you press Save.
+- It needs the new version of your theme (Giga 1.11, Simply 1.10, Hentai Noir 1.10, Onyx 1.6, PicsXXX 1.6): update TubePress first, then the theme.
+- New in 1.7.1: Move waits for your site to load, going quickly from one page to another no longer empties the board, and Appearance tells you when a page does not open.
+
 ## 1.7.0 - 2026-12-30
 
 - Move the sections of your pages, right on your site.
