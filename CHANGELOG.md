@@ -2,6 +2,13 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.5.1 - 2026-12-30
+
+- The new admin always comes with its own files
+- After an update, some servers kept the design files of the previous version for two minutes, long enough for a CDN such as Cloudflare or for the browser to keep them for a month: the new pages were then shown with the old design. Each version now has its own folder, so two versions can never be mixed.
+- The files of earlier versions are removed by themselves.
+- This update contains everything 1.5.0 brought: the new admin, clear on a computer and on a phone.
+
 ## 1.5.0 - 2026-12-30
 
 - A new admin, clear on a computer and on a phone
