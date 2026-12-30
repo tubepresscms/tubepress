@@ -2,6 +2,25 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.5.0 - 2026-12-30
+
+- A new admin, clear on a computer and on a phone
+- The whole admin has been redrawn with one design: plain words, fewer clicks, and everything can be done from a phone. Your content, your settings and your addresses do not change.
+- Find anything: press Ctrl K, or touch the magnifier, and type the name of a video, a page or a setting.
+- Light, dark, or like your device: open the menu of your account, at the top right.
+- Dashboard: what waits for you comes first, and a new site gets its first steps, ticked off as you go. You choose the blocks and their order.
+- Videos and albums: one page instead of tabs. A file is sent as soon as you choose it, while you fill in the rest, and the picture can be taken from the video itself.
+- Lists: tick several lines and change their status, categories, tags, pornstars, channels or type at once. On a phone, each line becomes a card.
+- Inbox: messages and reports are together, and what a visitor reports can be taken offline in one click.
+- SEO has a page of its own, the same with every theme.
+- Updates: one button updates everything, a copy is saved first, and you can go back to an earlier version.
+- Settings say what they do, show an option only when it is useful, and test it: storage servers, email, Telegram, which now finds the number of your chat by itself.
+- Code of the theme: the earlier versions of a file are kept, and you can put one back.
+- After signing in, the admin opens the page you had asked for.
+- Fixed: the API secret was readable by moderators on the Import page, the price calculator of the catalogue gave no price, the note of a report could not be erased, and the descriptions written for search engines could contain codes instead of dashes and quotes.
+- The Help Center has been rewritten to follow the new screens.
+- Your themes and plugins have the new design too: update them from the same page. The versions you have now keep working.
+
 ## 1.4.15 - 2026-12-29
 
 - Your site makes the preview clips by itself
