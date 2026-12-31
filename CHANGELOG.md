@@ -2,6 +2,20 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.11.0 - 2026-12-31
+
+- Edit the HTML and the CSS of any part of your site, by clicking on it
+- New button in Appearance: Code. Click a title, a menu, a card, the footer… Its HTML and its CSS open under your site.
+- Change the code and your site follows, for you only. Your visitors see it when you press Save.
+- Add a text, a link, a button, a picture or the code of an ad before, inside or after any part. Duplicate a part, replace its picture, or remove it.
+- One change for one part, or for all the ones like it: put a badge on every video card at once, each card keeps its own title and link. Choose the pages and the languages too.
+- CSS made easy: the rules of your theme for this part are beside yours. Click a line to change it, pick colors with a click, and if your theme is stronger, one button makes yours win.
+- Nothing to fear: a mistake is explained with its line and never reaches your site. Each change has a switch, and one click puts the part back as your theme made it.
+- Works with every theme, on computers, tablets and phones. Updates of your theme keep your changes.
+- In Change, the part you click now shows a Code button.
+- Your AI assistant can do it too: “Add a button to my Telegram under the title of every video”.
+- The Help Center has a new guide: Edit the HTML and the CSS of any part.
+
 ## 1.10.1 - 2026-12-31
 
 - AI apps connect on more servers
