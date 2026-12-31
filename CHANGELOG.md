@@ -2,6 +2,21 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.8.0 - 2026-12-31
+
+- A new Help Center: it opens beside your page, and it answers.
+- Ask your question as you would say it, even with typing mistakes, in English or in your own language. The answer comes first, then the steps.
+- The guide stays beside your page while you work. Its links open the right page and show you the setting.
+- "On your site now" looks at your own site: what is off, what failed, what waits.
+- 200 guides, all rewritten, and a new part: Fix a problem.
+- Writing to support? A guide that answers shows up while you type.
+- Also new:
+- Settings, General: see the address of your site, and change it when you move.
+- Import a CSV or JSON file in the section you choose, online or as drafts. A line without a player is reported.
+- Your members can sign in at /login, even when sign-ups are closed.
+- A visitor who reports a video can give a link.
+- Clearer messages for licenses, updates and imports.
+
 ## 1.7.1 - 2026-12-31
 
 - Move the sections of your pages, right on your site. This version also makes Appearance steadier on a slow server or a slow connection.
