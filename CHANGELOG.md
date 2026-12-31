@@ -2,6 +2,18 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.11.2 - 2026-12-31
+
+- Stronger security, and licenses checked everywhere
+- Two-step sign-in covers every page of the admin, and the number of wrong codes is limited for each account.
+- Imports and feeds: every step of a download is checked before your site follows it.
+- Every plugin and theme must carry our signature to be installed, like the updates of TubePress itself.
+- The formatted texts of your pages and your footer go through a new, stricter filter. They look the same.
+- The licenses of paid plugins and themes are checked on every site, even when only the scheduled task of the server runs. A site that uses them without a TubePress account is told at the top of the admin, and has seven days to connect.
+- In the catalogue, a gallery shows some of its pictures and says how many it holds. You get them all when you import it.
+- The scripts of your storage and conversion servers are for administrators only.
+- Lighter: code that nothing used any more is gone.
+
 ## 1.11.1 - 2026-12-31
 
 - Typing code by hand is smoother in the new code editor
