@@ -2,6 +2,18 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.9.0 - 2026-12-31
+
+- Secure links now close the direct address of your videos
+- With Secure links on, the videos and photos kept on your own server have no public address any more. Only the pages of your site open them. An address that was already copied elsewhere stops working within a few minutes.
+- It is the same switch as before, in Settings, Storage. There is nothing to set on your server. If it was already on, your files are protected a few minutes after this update.
+- Do you show your videos on another site of yours? Use their embed code: it keeps working.
+- Also in this version:
+- Members type their password to change their email. An open session is no longer enough to take an account.
+- Resetting the settings of a theme keeps your colors, with every theme.
+- The access you give to the support is deleted 7 days after you open the ticket.
+- When nothing can convert videos, your members only see the formats that play as they are.
+
 ## 1.8.0 - 2026-12-31
 
 - A new Help Center: it opens beside your page, and it answers.
