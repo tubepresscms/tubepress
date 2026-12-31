@@ -2,6 +2,14 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.11.1 - 2026-12-31
+
+- Typing code by hand is smoother in the new code editor
+- Type a closing tag or a closing brace yourself: the editor no longer adds it twice.
+- In a text, a parenthesis or a quote is no longer closed for you.
+- A tag you are still writing is not shown as a mistake.
+- On a phone, long lines of code use the whole width.
+
 ## 1.11.0 - 2026-12-31
 
 - Edit the HTML and the CSS of any part of your site, by clicking on it
