@@ -2,6 +2,19 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.10.0 - 2026-12-31
+
+- Let Claude, ChatGPT or another AI app run your site for you
+- New page in your admin: AI assistant. Turn it on, copy the address, paste it in your AI app and say what the app may do. It is free, and there is nothing to install.
+- Ask in your own words: “Import 20 new videos”, “Make my site dark blue”, “What needs my attention today?”. The app does it in your admin and tells you what it did.
+- It works on everything: videos, galleries, categories, pages, translations, the look and its order, menus, SEO, ads, comments, members, plugins, updates and repairs.
+- It can search the catalogue, give you the price, and import what you choose.
+- You stay in charge. An app may only look, or manage your site, or also buy, up to the credits you set for each month. It asks you before it deletes, buys or changes a large part of your site.
+- Every change is listed for 90 days, and one button takes most of them back.
+- Your passwords and your keys are never shown to the app. It cannot buy credits, change the code of a plugin or touch the accounts of administrators.
+- Made for Claude, ChatGPT (Business, Enterprise and Edu plans), Claude Code, Cursor, Windsurf, VS Code, and any app that accepts an MCP server. Your site must be online, in https.
+- The Help Center has new guides: AI assistant, what to ask, what it may do, and what to do when an app does not connect.
+
 ## 1.9.0 - 2026-12-31
 
 - Secure links now close the direct address of your videos
