@@ -2,6 +2,12 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.10.1 - 2026-12-31
+
+- AI apps connect on more servers
+- Some web servers close the address where Claude, ChatGPT and the other AI apps learn how to sign in to your site. Most apps now find a second way in, with nothing to change on your server.
+- The page AI assistant tells you when your server is one of them, and the Help Center gives the line to correct.
+
 ## 1.10.0 - 2026-12-31
 
 - Let Claude, ChatGPT or another AI app run your site for you
