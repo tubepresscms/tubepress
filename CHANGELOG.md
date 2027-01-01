@@ -2,6 +2,14 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.12.2 - 2027-01-01
+
+- The AI assistant knows everything that is new
+- Ask your AI how your site is doing: it gives the views of today, of the week and of the month, day by day, and says what changed.
+- It finds the videos that share the same title, hides many pages from Google at once and lets them back in, shows an email as people receive it, lists what the update of a theme changes, and arranges your dashboard.
+- An app that may only look can now run the SEO checkup and the check of your server for you. It still changes nothing.
+- On the page of your videos, the filters stay on one line on every screen. And when you tick videos on a small computer screen, every button is in view, Delete included.
+
 ## 1.12.1 - 2027-01-01
 
 - The checkup no longer worries about your sitemap after an update
