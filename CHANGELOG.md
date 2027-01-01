@@ -2,6 +2,11 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.12.1 - 2027-01-01
+
+- The checkup no longer worries about your sitemap after an update
+- On a quiet site, the SEO checkup said that the sitemap was old right after the update, while TubePress was about to make it again. It now warns only when the background tasks of your site have really stopped.
+
 ## 1.12.0 - 2027-01-01
 
 - Your site is ready for Google, and tells you what to improve
