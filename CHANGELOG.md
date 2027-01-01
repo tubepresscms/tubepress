@@ -2,6 +2,11 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.12.3 - 2027-01-01
+
+- The AI assistant reads the views of a photo site
+- On a site of photo galleries, the AI assistant said that no view was counted: only the views of videos are counted day by day. It now gives the views of your albums since the start, and the new albums of each day.
+
 ## 1.12.2 - 2027-01-01
 
 - The AI assistant knows everything that is new
