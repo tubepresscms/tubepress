@@ -2,6 +2,21 @@
 
 Release history of the TubePress CMS. Canonical page: [tubepress.io/changelog](https://tubepress.io/changelog) - download: [tubepress.io/download](https://tubepress.io/download).
 
+## 1.12.0 - 2027-01-01
+
+- Your site is ready for Google, and tells you what to improve
+- SEO opens on a checkup. It looks at your site the way Google does and lists what to improve, the most useful first. Each line has a button that does the work or opens the right page.
+- TubePress writes the title and the description of every page with the words people search for, in every language of your site. If your site already exists, its titles stay as they are until you press Use them in the checkup.
+- Every video, album, category, tag, pornstar and channel has a new box, On Google: its own title and description, with a preview, and a switch to hide it from Google.
+- A page that changes address keeps its visitors: the old address leads to the new one by itself, also when you turn a language off.
+- In SEO, Moved pages sends the old addresses of your site to the right ones. Paste a whole list when you come from another script, and see which addresses people ask for and do not find.
+- Bing, Yandex, Seznam and Naver hear about your new pages within minutes. The sitemap that Google reads is made up to four times faster on big sites.
+- Page 2, 3, 4… of a list now count as pages of their own for Google, and empty lists stay out of it.
+- Google can always open the picture and the file of your videos, even on a storage whose links expire, and the pages of an adult site carry the label it asks for.
+- In Videos, a new filter shows the videos without a description, without a category, or with a title used twice.
+- Your site has an RSS feed of its newest videos, and a switch that keeps AI assistants out.
+- The AI assistant can read the checkup, write these titles and move addresses too.
+
 ## 1.11.2 - 2026-12-31
 
 - Stronger security, and licenses checked everywhere
